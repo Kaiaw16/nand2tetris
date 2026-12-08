@@ -1,0 +1,8 @@
+push constant 10
+pop local 0
+push constant 21
+pop local 2
+push local 0
+push local 2
+add
+pop argument 1

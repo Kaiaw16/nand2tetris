@@ -1,0 +1,3 @@
+function Foo.bar 2
+label END
+goto END

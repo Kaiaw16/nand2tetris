@@ -1,0 +1,7 @@
+push constant 10
+pop temp 0
+push constant 21
+pop temp 6
+push temp 0
+push temp 6
+add

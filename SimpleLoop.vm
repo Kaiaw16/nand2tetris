@@ -1,0 +1,17 @@
+push constant 3
+pop temp 0          // i = 3
+push constant 0
+pop temp 1          // sum = 0
+label LOOP
+push temp 1
+push temp 0
+add
+pop temp 1          // sum = sum + i
+push temp 0
+push constant 1
+sub
+pop temp 0          // i = i - 1
+push temp 0
+if-goto LOOP        // i が 0 でなければ、LOOP に戻る
+label END
+goto END            // 終わったら、ここで止まる

@@ -1,0 +1,12 @@
+@i
+M=1
+(LOOP)
+@i
+D=M
+@END
+D;JGT
+@LOOP
+0;JMP
+(END)
+@END
+0;JMP

@@ -1,0 +1,7 @@
+push constant 12
+push constant 10
+and
+push constant 5
+or
+neg
+not

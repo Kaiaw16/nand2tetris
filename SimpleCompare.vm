@@ -1,0 +1,9 @@
+push constant 5
+push constant 3
+gt
+push constant 5
+push constant 3
+lt
+push constant 3
+push constant 5
+lt
